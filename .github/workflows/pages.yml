@@ -1,4 +1,5 @@
 name: Publish DreamLedger MTG static continuity mirror
+# Triggered through the Contents API so the public Pages workflow receives a push event.
 on:
   push:
     branches: [main]
