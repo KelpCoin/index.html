@@ -1,0 +1,103 @@
+/* MTG adapter: the live DreamLedger homepage stylesheet is the authority. */
+@import url('/index.html/assets/bec-neon.css');
+:root[data-silo="mtg"]{color-scheme:dark;--dl-home-bg:#080b10;--dl-home-panel:#111722;--dl-home-line:#2d3948;--dl-home-ink:#f7f9fb;--dl-home-muted:#b3bfcb;--dl-home-mint:#c5ff35;--dl-home-gold:var(--dl-home-ink);--dl-home-font:Inter,"Segoe UI",system-ui,sans-serif;--silo-serif:"Space Grotesk",Inter,"Segoe UI",system-ui,sans-serif;--silo-sans:var(--dl-home-font)}
+:root[data-silo="mtg"] body{--accent:var(--signal,#c5ff35);--gold:var(--signal,#c5ff35);--gold-dark:var(--signal,#c5ff35);--green:var(--signal,#c5ff35);--good:var(--signal,#c5ff35);--panel:var(--surface,#111722);--silo-bg:var(--bg,#080b10);--silo-bg-elev:var(--surface,#111722);--silo-surface:var(--surface,#111722);--silo-surface-2:#141e28;--silo-ink:var(--ink,#f7f9fb);--silo-muted:var(--muted,#b3bfcb);--silo-dim:var(--muted,#b3bfcb);--silo-line:var(--line,#2d3948);--silo-accent:var(--signal,#c5ff35);--silo-accent-bright:var(--signal,#c5ff35);--silo-accent-soft:var(--glow);--silo-ok:var(--signal,#c5ff35)}
+:root[data-silo="mtg"] .price,:root[data-silo="mtg"] .deck .price,:root[data-silo="mtg"] .pricebox strong{color:var(--ink,#f7f9fb)}
+:root[data-silo="mtg"] .brand span,:root[data-silo="mtg"] .eyebrow,:root[data-silo="mtg"] .badge{color:var(--signal,#c5ff35)}
+:root[data-silo="mtg"] .btn,:root[data-silo="mtg"] button{font-family:inherit}
+:root[data-silo="mtg"] .primary,:root[data-silo="mtg"] .silo-btn-gold,:root[data-silo="mtg"] .buy{background:var(--signal,#c5ff35);border-color:var(--signal,#c5ff35);color:#081009}
+:root[data-silo="mtg"] .panel,:root[data-silo="mtg"] .deck{background:linear-gradient(150deg,#15202b,#0e131d);border-color:var(--line,#2d3948)}
+:root[data-silo="mtg"] :is(a,button,input,select,textarea,summary):focus-visible{outline:3px solid #f7fbff;outline-offset:3px}
+:root[data-silo="mtg"] .silo-display,:root[data-silo="mtg"] .silo-h2,:root[data-silo="mtg"] .silo-h3{font-family:"Space Grotesk",Inter,"Segoe UI",system-ui,sans-serif;color:var(--ink)}
+@media(prefers-reduced-motion:reduce){:root[data-silo="mtg"] *{scroll-behavior:auto!important;animation:none!important}}
+:root[data-silo="mtg"] .btn.gold{background:var(--signal,#c5ff35);color:#081009;border-color:var(--signal,#c5ff35)}
+:root[data-silo="mtg"] .label,:root[data-silo="mtg"] .kicker{color:var(--signal,#c5ff35)}
+:root[data-silo="mtg"] .cta{border-color:var(--signal,#c5ff35)}
+
+
+/* MTG homepage commerce refresh */
+:root[data-silo="mtg"] .mtg-home{max-width:1240px}
+:root[data-silo="mtg"] .mtg-header{display:flex;align-items:center;gap:26px;min-height:76px}
+:root[data-silo="mtg"] .mtg-header .bec-nav{margin-left:auto;gap:clamp(8px,1.5vw,22px)}
+:root[data-silo="mtg"] .mtg-header .bec-nav a{font-size:13px;color:#c5cbd1}
+:root[data-silo="mtg"] .mtg-hero{min-height:560px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:40px;padding:66px 0 72px;overflow:hidden}
+:root[data-silo="mtg"] .mtg-kicker{font-size:11px;letter-spacing:.18em;font-weight:800;color:#c5ff35;margin:0 0 18px}
+:root[data-silo="mtg"] .mtg-live-dot{display:inline-block;width:7px;height:7px;background:#c5ff35;border-radius:50%;margin:0 9px 1px 0;box-shadow:0 0 14px #c5ff35}
+:root[data-silo="mtg"] .mtg-hero h1{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:clamp(54px,7.4vw,100px);line-height:.91;letter-spacing:-.075em;margin:0 0 26px;max-width:9ch}
+:root[data-silo="mtg"] .mtg-hero h1 em,:root[data-silo="mtg"] .mtg-section-heading h2 em,:root[data-silo="mtg"] .mtg-community-panel h2 em,:root[data-silo="mtg"] .mtg-sell-strip h2 em{font-style:normal;color:#c5ff35}
+:root[data-silo="mtg"] .mtg-hero-lead{font-size:18px;line-height:1.65;color:#b5bec8;max-width:530px;margin:0 0 27px}
+:root[data-silo="mtg"] .mtg-hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+:root[data-silo="mtg"] .mtg-button{display:inline-flex;align-items:center;justify-content:center;gap:20px;min-height:52px;padding:0 20px;border:1px solid #45515d;border-radius:4px;text-decoration:none;font-size:13px;font-weight:800;letter-spacing:.02em}
+:root[data-silo="mtg"] .mtg-button-primary{background:#c5ff35;color:#090d0c;border-color:#c5ff35}
+:root[data-silo="mtg"] .mtg-button-quiet{color:#f4f7fa;background:#101720}
+:root[data-silo="mtg"] .mtg-proofline{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:30px;color:#9aa6b1;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+:root[data-silo="mtg"] .mtg-proofline i{width:3px;height:3px;border-radius:50%;background:#c5ff35}
+:root[data-silo="mtg"] .mtg-hero-art{height:420px;position:relative;display:grid;place-items:center}
+:root[data-silo="mtg"] .mtg-orbit{position:absolute;border:1px solid rgba(197,255,53,.2);border-radius:50%;transform:rotate(-22deg)}
+:root[data-silo="mtg"] .mtg-orbit-one{width:420px;height:280px}
+:root[data-silo="mtg"] .mtg-orbit-two{width:320px;height:420px;transform:rotate(35deg)}
+:root[data-silo="mtg"] .mtg-card-stack{position:relative;width:310px;height:360px;display:grid;place-items:center}
+:root[data-silo="mtg"] .mtg-card-back{position:absolute;left:10px;top:20px;transform:rotate(-12deg);filter:drop-shadow(0 25px 35px rgba(0,0,0,.6))}
+:root[data-silo="mtg"] .mtg-card-back img{width:210px;height:294px;object-fit:cover;border:5px solid #d9d6c8;border-radius:13px}
+:root[data-silo="mtg"] .mtg-card-note{position:absolute;right:-6px;bottom:4px;width:205px;height:245px;padding:22px;background:linear-gradient(145deg,#d8ff82,#9ccf22);color:#10150b;display:flex;flex-direction:column;justify-content:space-between;transform:rotate(8deg);box-shadow:0 22px 50px rgba(0,0,0,.5)}
+:root[data-silo="mtg"] .mtg-card-note span,:root[data-silo="mtg"] .mtg-card-note small{font-size:9px;font-weight:900;letter-spacing:.14em;color:#263517}
+:root[data-silo="mtg"] .mtg-card-note strong{font:800 27px/1.02 "Space Grotesk",Inter,sans-serif;letter-spacing:-.05em}
+:root[data-silo="mtg"] .mtg-float-tag{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 13px;background:#111923;border:1px solid #35434e;color:#dce3e9;font-size:9px;letter-spacing:.14em}
+:root[data-silo="mtg"] .mtg-float-tag b{color:#c5ff35;font-size:16px}
+:root[data-silo="mtg"] .mtg-float-tag-top{top:30px;right:4px}
+:root[data-silo="mtg"] .mtg-float-tag-bottom{bottom:20px;left:0}
+:root[data-silo="mtg"] .mtg-shortcuts{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid #303a43;margin-bottom:76px}
+:root[data-silo="mtg"] .mtg-shortcuts>a{position:relative;display:flex;flex-direction:column;gap:8px;padding:22px 20px;border-right:1px solid #303a43;text-decoration:none;min-height:135px}
+:root[data-silo="mtg"] .mtg-shortcuts>a:last-child{border-right:0}
+:root[data-silo="mtg"] .mtg-shortcut-index,:root[data-silo="mtg"] .mtg-feature-no{font-size:9px;letter-spacing:.16em;color:#a3adb6;font-weight:800}
+:root[data-silo="mtg"] .mtg-shortcuts strong{font-size:18px;color:#f5f7f8}
+:root[data-silo="mtg"] .mtg-shortcuts small{font-size:12px;color:#9aa6b1}
+:root[data-silo="mtg"] .mtg-arrow{position:absolute;right:18px;top:18px;color:#c5ff35}
+:root[data-silo="mtg"] .mtg-section{padding:20px 0 76px;scroll-margin-top:30px}
+:root[data-silo="mtg"] .mtg-section-heading{display:grid;grid-template-columns:1fr .7fr;gap:40px;align-items:end;margin-bottom:30px}
+:root[data-silo="mtg"] .mtg-section-heading h2,:root[data-silo="mtg"] .mtg-community-panel h2,:root[data-silo="mtg"] .mtg-sell-strip h2{font:800 clamp(34px,4.5vw,56px)/1 "Space Grotesk",Inter,system-ui,sans-serif;letter-spacing:-.06em;margin:0}
+:root[data-silo="mtg"] .mtg-section-heading>p{color:#aeb8c1;font-size:14px;line-height:1.7;max-width:420px;margin:0 0 4px}
+:root[data-silo="mtg"] .mtg-catalog-tools{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:end}
+:root[data-silo="mtg"] .mtg-search{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#aeb8c1}
+:root[data-silo="mtg"] .mtg-search input{margin-top:8px;min-height:56px;background:#101720;border:1px solid #394652;border-radius:3px;padding:0 18px;font-size:15px;text-transform:none;letter-spacing:normal}
+:root[data-silo="mtg"] .mtg-filter{border:0;padding:0;min-width:180px}
+:root[data-silo="mtg"] .mtg-filter summary{min-height:56px;padding:16px;background:#101720;border:1px solid #394652;border-radius:3px;list-style:none}
+:root[data-silo="mtg"] .mtg-filter summary::-webkit-details-marker{display:none}
+:root[data-silo="mtg"] .mtg-filter .filters{grid-template-columns:repeat(3,minmax(130px,1fr));position:absolute;z-index:4;right:0;background:#111923;border:1px solid #394652;padding:18px;min-width:min(580px,90vw)}
+:root[data-silo="mtg"] .mtg-catalog-meta{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:18px 0}
+:root[data-silo="mtg"] .mtg-catalog-meta p{margin:0;font-size:12px}
+:root[data-silo="mtg"] .mtg-catalog-meta>a{font-size:12px;font-weight:800;text-decoration:none}
+:root[data-silo="mtg"] .mtg-product-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+:root[data-silo="mtg"] .mtg-product-grid .deck{min-height:255px;padding:24px;border:1px solid #303c47;border-radius:3px;background:linear-gradient(145deg,#151e28,#0d131a)}
+:root[data-silo="mtg"] .mtg-product-grid .deck h3{font:700 22px/1.12 "Space Grotesk",Inter,sans-serif;letter-spacing:-.035em}
+:root[data-silo="mtg"] .mtg-product-grid .deck .price{font-size:25px;color:#f5f7f8}
+:root[data-silo="mtg"] .mtg-product-grid .deck .btn{border-radius:3px;font-size:11px}
+:root[data-silo="mtg"] .mtg-product-grid .deck .badge{font-size:9px;letter-spacing:.14em}
+:root[data-silo="mtg"] .mtg-value-band{display:grid;grid-template-columns:.85fr 1.3fr auto;gap:35px;align-items:center;padding:32px;margin:10px 0 70px;background:#c5ff35;color:#10150b}
+:root[data-silo="mtg"] .mtg-value-band>div span{font-size:9px;letter-spacing:.15em;font-weight:900}
+:root[data-silo="mtg"] .mtg-value-band>div strong{display:block;margin-top:12px;font:800 30px/.98 "Space Grotesk",Inter,sans-serif;letter-spacing:-.05em}
+:root[data-silo="mtg"] .mtg-value-band>p{font-size:13px;line-height:1.7;margin:0;color:#263319}
+:root[data-silo="mtg"] .mtg-value-band>a{font-size:11px;font-weight:900;color:#10150b;white-space:nowrap}
+:root[data-silo="mtg"] .mtg-feature-grid{display:grid;grid-template-columns:1.15fr .85fr .85fr;gap:14px}
+:root[data-silo="mtg"] .mtg-feature-card{min-height:265px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid #34414d;background:#111923;text-decoration:none}
+:root[data-silo="mtg"] .mtg-feature-card-main{background:linear-gradient(145deg,#1a2b31,#111923)}
+:root[data-silo="mtg"] .mtg-feature-card h3{font:700 25px/1.05 "Space Grotesk",Inter,sans-serif;letter-spacing:-.04em;margin:0 0 12px}
+:root[data-silo="mtg"] .mtg-feature-card p{font-size:13px;line-height:1.65;color:#aeb8c1;margin:0}
+:root[data-silo="mtg"] .mtg-feature-link{font-size:11px;font-weight:850;color:#c5ff35}
+:root[data-silo="mtg"] .mtg-community-panel{display:grid;grid-template-columns:1fr .8fr;gap:60px;align-items:center;padding:54px;margin:20px 0 70px;background:#111923;border:1px solid #303c47}
+:root[data-silo="mtg"] .mtg-community-panel>div:first-child>p:not(.mtg-kicker){max-width:460px;color:#aeb8c1;font-size:14px;line-height:1.7;margin:22px 0}
+:root[data-silo="mtg"] .mtg-community-points{display:flex;flex-direction:column}
+:root[data-silo="mtg"] .mtg-community-points>div{display:flex;gap:20px;padding:19px 0;border-bottom:1px solid #34414d}
+:root[data-silo="mtg"] .mtg-community-points>b,:root[data-silo="mtg"] .mtg-community-points>div>b{font:700 18px "Space Grotesk",sans-serif;color:#c5ff35}
+:root[data-silo="mtg"] .mtg-community-points span{display:flex;flex-direction:column;gap:5px}
+:root[data-silo="mtg"] .mtg-community-points strong{font-size:14px}
+:root[data-silo="mtg"] .mtg-community-points small{font-size:12px;color:#9eabb6}
+:root[data-silo="mtg"] .mtg-sell-strip{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:34px 0 60px;border-top:1px solid #303c47}
+:root[data-silo="mtg"] .mtg-sell-strip h2{font-size:clamp(30px,4vw,44px);max-width:18ch}
+:root[data-silo="mtg"] .mtg-footer{display:flex;justify-content:space-between;align-items:center;gap:25px;padding-block:30px}
+:root[data-silo="mtg"] .mtg-footer p{color:#9eabb6;font-size:11px}
+:root[data-silo="mtg"] .mtg-footer nav{display:flex;gap:18px;flex-wrap:wrap}
+:root[data-silo="mtg"] .mtg-footer nav a{font-size:11px;color:#c5cbd1}
+:root[data-silo="mtg"] .mtg-home :is(a,button,input,select,summary):focus-visible{outline:3px solid #c5ff35;outline-offset:4px}
+@media(max-width:850px){:root[data-silo="mtg"] .mtg-hero{grid-template-columns:1fr;gap:0;padding:52px 0 38px}:root[data-silo="mtg"] .mtg-hero-art{height:340px}:root[data-silo="mtg"] .mtg-shortcuts{grid-template-columns:repeat(2,1fr);margin-bottom:55px}:root[data-silo="mtg"] .mtg-shortcuts>a:nth-child(2){border-right:0}:root[data-silo="mtg"] .mtg-shortcuts>a:nth-child(-n+2){border-bottom:1px solid #303a43}:root[data-silo="mtg"] .mtg-section-heading{grid-template-columns:1fr;gap:14px}:root[data-silo="mtg"] .mtg-product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}:root[data-silo="mtg"] .mtg-value-band{grid-template-columns:1fr 1fr}:root[data-silo="mtg"] .mtg-value-band>a{grid-column:1/-1}:root[data-silo="mtg"] .mtg-feature-grid{grid-template-columns:1fr 1fr}:root[data-silo="mtg"] .mtg-feature-card-main{grid-column:1/-1}:root[data-silo="mtg"] .mtg-community-panel{padding:34px;gap:30px}}
+@media(max-width:560px){:root[data-silo="mtg"] .mtg-header{flex-wrap:wrap;gap:8px;padding-block:13px}:root[data-silo="mtg"] .mtg-header .bec-nav{order:3;width:100%;margin:0;overflow-x:auto;flex-wrap:nowrap;white-space:nowrap}:root[data-silo="mtg"] .mtg-header .bec-nav a{padding:8px 10px}:root[data-silo="mtg"] .mtg-hero{padding-top:42px}:root[data-silo="mtg"] .mtg-hero h1{font-size:58px}:root[data-silo="mtg"] .mtg-hero-art{height:300px}:root[data-silo="mtg"] .mtg-orbit-one{width:300px;height:210px}:root[data-silo="mtg"] .mtg-orbit-two{width:230px;height:300px}:root[data-silo="mtg"] .mtg-card-back img{width:165px;height:230px}:root[data-silo="mtg"] .mtg-card-note{width:155px;height:190px;padding:15px;right:8px}:root[data-silo="mtg"] .mtg-card-note strong{font-size:21px}:root[data-silo="mtg"] .mtg-float-tag-top{right:-4px;top:5px}:root[data-silo="mtg"] .mtg-float-tag-bottom{left:-2px;bottom:2px}:root[data-silo="mtg"] .mtg-shortcuts>a{padding:17px 13px;min-height:120px}:root[data-silo="mtg"] .mtg-shortcuts strong{font-size:15px}:root[data-silo="mtg"] .mtg-catalog-tools{grid-template-columns:1fr}:root[data-silo="mtg"] .mtg-filter .filters{position:static;grid-template-columns:1fr;width:100%;min-width:0}:root[data-silo="mtg"] .mtg-catalog-meta{align-items:flex-start;flex-direction:column}:root[data-silo="mtg"] .mtg-product-grid{grid-template-columns:1fr}:root[data-silo="mtg"] .mtg-value-band{grid-template-columns:1fr;padding:25px;gap:15px}:root[data-silo="mtg"] .mtg-feature-grid{grid-template-columns:1fr}:root[data-silo="mtg"] .mtg-feature-card-main{grid-column:auto}:root[data-silo="mtg"] .mtg-feature-card{min-height:205px}:root[data-silo="mtg"] .mtg-community-panel{grid-template-columns:1fr;padding:25px;gap:25px}:root[data-silo="mtg"] .mtg-sell-strip{align-items:flex-start;flex-direction:column}:root[data-silo="mtg"] .mtg-footer{align-items:flex-start;flex-direction:column}}

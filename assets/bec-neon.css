@@ -1,0 +1,160 @@
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/index.html/assets/fonts/inter-400.woff) format('woff')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(/index.html/assets/fonts/inter-600.woff) format('woff')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/index.html/assets/fonts/inter-700.woff) format('woff')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(/index.html/assets/fonts/space-grotesk-500.woff) format('woff')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:600;font-display:swap;src:url(/index.html/assets/fonts/space-grotesk-600.woff) format('woff')}
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:700;font-display:swap;src:url(/index.html/assets/fonts/space-grotesk-700.woff) format('woff')}
+
+:root{color-scheme:dark}
+html{scroll-behavior:smooth}
+body.bec-neon{
+  --signal:#c5ff35;
+  --glow:rgba(197,255,53,.14);
+  --bg:#07090d;
+  --surface:#121820;
+  --surface-2:#18222c;
+  --line:#2f3b48;
+  --ink:#f4f7fa;
+  --muted:#a8b4c0;
+  --soft:#7f8c99;
+  margin:0;min-height:100vh;color:var(--ink);
+  background:var(--bg);
+  font:16px/1.6 Inter,"Segoe UI",system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  padding-top:env(safe-area-inset-top);
+}
+.bec-neon *{box-sizing:border-box}
+.bec-neon a{color:inherit;text-decoration:none}
+.bec-neon a:hover{color:var(--signal)}
+.bec-neon ::selection{background:var(--signal);color:#081009}
+
+.bec-neon h1,.bec-neon h2,.bec-neon h3{
+  font-family:"Space Grotesk",Inter,system-ui,sans-serif;
+  letter-spacing:-.03em;line-height:1.12;font-weight:700;color:var(--ink);margin:0 0 .5em
+}
+.bec-neon h1{font-size:clamp(2rem,5.5vw,3.25rem);line-height:1.08;letter-spacing:-.04em}
+.bec-neon h2{font-size:clamp(1.4rem,3vw,1.85rem)}
+.bec-neon h3{font-size:clamp(1.1rem,2vw,1.35rem)}
+.bec-neon p{margin:0 0 1em;color:var(--muted)}
+.bec-neon strong{color:var(--ink)}
+
+.bec-neon .bec-wrap{width:min(1100px,calc(100% - 32px));margin-inline:auto}
+.bec-neon .skip-link{position:absolute;z-index:100;left:12px;top:-90px;padding:12px 16px;border-radius:10px;background:var(--signal);color:#081009!important;font-weight:800}
+.bec-neon .skip-link:focus{top:10px}
+
+/* Sticky header — stays on screen while user scrolls (phone-first) */
+.bec-neon .bec-header{
+  position:sticky;top:0;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  min-height:56px;padding:8px 0;
+  background:rgba(7,9,13,.94);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--line);
+  /* iOS safe area when stuck at top */
+  top:env(safe-area-inset-top,0);
+}
+.bec-neon .bec-logo{
+  font-family:"Space Grotesk",Inter,system-ui,sans-serif;
+  font-size:1.05rem;font-weight:700;letter-spacing:-.04em;color:#fff;white-space:nowrap;flex-shrink:0
+}
+.bec-neon .bec-logo span{color:var(--signal)}
+
+/* Primary scroll row: Pay + Account always visible; secondary can scroll */
+.bec-neon .bec-nav{
+  display:flex;align-items:center;gap:6px 10px;flex-wrap:nowrap;justify-content:flex-end;
+  max-width:min(72vw,720px);overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none
+}
+.bec-neon .bec-nav::-webkit-scrollbar{display:none}
+.bec-neon .bec-nav a{
+  color:var(--muted);font-size:13px;font-weight:600;padding:8px 6px;min-height:40px;
+  display:inline-flex;align-items:center;white-space:nowrap;flex-shrink:0
+}
+.bec-neon .bec-nav a:hover,.bec-neon .bec-nav a:focus-visible{color:var(--signal)}
+.bec-neon .bec-nav a[aria-current="page"]{color:var(--signal)}
+.bec-neon .bec-nav .nav-pay{
+  border:1px solid var(--signal);border-radius:999px;padding:7px 12px;color:var(--signal);font-weight:800
+}
+.bec-neon .bec-nav .nav-join{
+  background:var(--signal);color:#0b170f;border-radius:999px;padding:8px 14px;font-weight:900
+}
+.bec-neon .bec-nav .nav-account{font-weight:700;color:var(--ink)}
+
+.bec-neon .bec-kicker{
+  font:700 11px/1.4 Inter,system-ui,sans-serif;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--signal);margin:0 0 10px
+}
+.bec-neon .bec-muted{color:var(--muted)}
+.bec-neon .bec-soft{color:var(--soft)}
+
+.bec-neon .bec-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  border:1px solid var(--signal);background:var(--signal);color:#081009;
+  font-size:14px;font-weight:800;border-radius:10px;min-height:48px;padding:12px 18px;cursor:pointer
+}
+.bec-neon .bec-btn:hover{background:#d8ff6a;border-color:#d8ff6a;color:#081009}
+.bec-neon .bec-btn.secondary{
+  border-color:var(--line);color:var(--ink);background:var(--surface)
+}
+.bec-neon .bec-btn.secondary:hover{border-color:var(--signal);color:var(--signal)}
+.bec-neon .bec-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+
+.bec-neon .bec-hero{padding:clamp(28px,5vw,56px) 0 24px}
+.bec-neon .bec-hero p{font-size:1.05rem;max-width:38em;line-height:1.65;color:var(--muted)}
+.bec-neon .bec-section{padding:28px 0;border-top:1px solid var(--line)}
+.bec-neon .bec-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px
+}
+.bec-neon .bec-card{
+  border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:18px;
+  display:flex;flex-direction:column;gap:8px;min-height:140px
+}
+.bec-neon a.bec-card:hover{border-color:var(--signal)}
+.bec-neon .bec-card h3{margin:0;font-size:1.15rem}
+.bec-neon .bec-card p{margin:0;font-size:14px;color:var(--muted);flex:1}
+.bec-neon .bec-chip{
+  color:var(--signal);font:700 11px/1.3 Inter,system-ui,sans-serif;
+  text-transform:uppercase;letter-spacing:.08em
+}
+.bec-neon .bec-price{font-size:1.25rem;font-weight:800;color:var(--ink)}
+.bec-neon .bec-footer{
+  border-top:1px solid var(--line);padding:24px 0 40px;color:var(--soft);font-size:13px;line-height:1.7
+}
+.bec-neon .bec-footer a{color:var(--muted);font-weight:600}
+.bec-neon .bec-footer a:hover{color:var(--signal)}
+
+.bec-neon .bec-search{
+  display:flex;align-items:center;gap:10px;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px;padding:10px;flex-wrap:wrap
+}
+.bec-neon .bec-search input,.bec-neon .bec-search select{
+  background:#0c1218;color:var(--ink);border:1px solid var(--line);border-radius:8px;
+  min-height:44px;padding:10px 12px;font:inherit;flex:1;min-width:140px
+}
+.bec-neon .bec-note{
+  border-left:3px solid var(--signal);padding:12px 16px;color:var(--muted);
+  background:var(--surface);font-size:14px;border-radius:0 10px 10px 0
+}
+
+.bec-neon :is(a,button,input,select,textarea,summary):focus-visible{
+  outline:3px solid #f7fbff;outline-offset:3px
+}
+
+/* Phone: sticky bar stays; account + pay pinned right */
+@media(max-width:720px){
+  .bec-neon .bec-header{
+    position:sticky;top:env(safe-area-inset-top,0);
+    flex-wrap:nowrap;min-height:52px;padding:6px 0;
+  }
+  .bec-neon .bec-logo{font-size:.95rem}
+  .bec-neon .bec-nav{
+    max-width:none;flex:1;justify-content:flex-end;gap:4px 8px;padding-bottom:0
+  }
+  .bec-neon .bec-nav a{font-size:12px;padding:6px 4px;min-height:36px}
+  .bec-neon .bec-nav .nav-pay,.bec-neon .bec-nav .nav-join{padding:6px 10px}
+  .bec-neon .bec-actions .bec-btn{flex:1 1 140px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .bec-neon *{animation:none!important;transition:none!important}
+}

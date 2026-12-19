@@ -1,0 +1,37 @@
+name: Publish DreamLedger MTG static continuity mirror
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'mtg/**'
+      - 'mtg-list/**'
+      - 'assets/**'
+      - 'data/mtg-catalog.json'
+      - 'silos/mtg/silo.json'
+      - '.nojekyll'
+      - '.github/workflows/pages.yml'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: dreamledger-mtg-pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout public static mirror
+        uses: actions/checkout@v4
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload only this public mirror repository
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Deploy public Pages site
+        id: deployment
+        uses: actions/deploy-pages@v4
