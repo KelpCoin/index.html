@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b10">
+<title>Magic NZ | DreamLedger</title>
+<meta name="description" content="New Zealand Magic marketplace for Commander decks and cards. Browse listings, free tools and community.">
+<style>
+:root{color-scheme:dark;--bg:#080b10;--panel:#121820;--line:#2a3442;--ink:#f4f7fa;--muted:#a8b4c0;--accent:#c5ff35}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}.wrap{width:min(1080px,calc(100% - 32px));margin:auto}
+header{position:sticky;top:0;background:#080b10f2;border-bottom:1px solid var(--line);z-index:5}
+.head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;flex-wrap:wrap}
+.logo{font-weight:900;letter-spacing:-.05em;font-size:20px}.logo span{color:var(--accent)}
+nav{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.hero{padding:52px 0 36px;display:grid;grid-template-columns:1.5fr 1fr;gap:24px;align-items:center}
+.kicker{color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+h1,h2,h3{line-height:1.1;letter-spacing:-.035em;margin:0 0 12px}h1{font-size:clamp(38px,7vw,66px)}h2{font-size:clamp(25px,4vw,36px)}h3{font-size:21px}
+p{color:var(--muted);margin:0 0 14px}.lead{font-size:18px;max-width:60ch}
+.hero-box{background:linear-gradient(145deg,#17232c,#10151d);border:1px solid var(--line);border-radius:18px;padding:24px}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.pill{border:1px solid var(--line);border-radius:999px;padding:6px 10px;color:var(--muted);font-size:12px}
+.section{border-top:1px solid var(--line);padding:30px 0}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px;min-height:260px}
+.sku{font-size:11px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}.price{font-size:27px;font-weight:900;letter-spacing:-.04em}
+.card p{font-size:14px;flex:1}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 14px;border-radius:10px;border:1px solid var(--accent);background:var(--accent);color:#091008;font-weight:850;font-size:13px}
+.btn.alt{background:transparent;color:var(--accent)}.note{border-left:3px solid var(--accent);padding:12px 16px;background:var(--panel);border-radius:0 10px 10px 0;font-size:13px}
+.grid2{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.tile{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--panel)}.tile strong{display:block;margin-bottom:5px}
+footer{border-top:1px solid var(--line);padding:25px 0 40px;font-size:13px;color:var(--muted)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:34px}.cards{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.card{min-height:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap head"><a class="logo" href="#top">DREAM<span>LEDGER</span> · MAGIC NZ</a><nav><a href="#shop">Shop decks</a><a href="#tools">Free tools</a><a href="#community">Community</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top" class="wrap">
+<section class="hero">
+<div><p class="kicker">New Zealand · Shop + community</p><h1>Buy the deck.<br>See every card.<br>Play local.</h1><p class="lead">A New Zealand Magic marketplace for Commander decks and cards, with clear NZD prices, open product pages and community tools.</p><div class="pills"><span class="pill">NZD pricing</span><span class="pill">Commander decks</span><span class="pill">0% peer-trade success fee</span></div></div>
+<aside class="hero-box"><p class="kicker">Marketplace principles</p><h2>Keep the deal clear.</h2><p>Check the exact list, condition, stock and postage before paying. A listing is not a completed sale until payment clears and stock is confirmed.</p><p><strong>Browsing is free.</strong> Peer-to-peer trades carry a 0% DreamLedger success fee.</p></aside>
+</section>
+<section class="section" id="shop"><p class="kicker">Featured product listings</p><h2>Commander decks for sale.</h2><p>Open the product page, review the deck and confirm availability before payment.</p>
+<div class="cards">
+<article class="card"><span class="sku">SKU · EDH_QUINTORIUS_0002</span><h3>Quintorius, Field Historian</h3><p>Boros Spirits / graveyard value. Full card grid, primer, strengths, weaknesses and a client-side experiment.</p><div class="price">NZ$90</div><a class="btn" href="https://buy.stripe.com/28EbJ18PHcO91DV5oEdwc3w" rel="noopener noreferrer">Existing Stripe checkout</a><a class="btn alt" href="https://cdn.jsdelivr.net/gh/KelpCoin/index.html@main/mtg/quintorius-field-historian.html">View product details</a></article>
+<article class="card"><span class="sku">SKU · EDH_DWYNEN_0001</span><h3>Dwynen, Gilt-Leaf Daen</h3><p>Mono-green Elf tribal. Sleeved Commander listing. Confirm stock and NZ shipping before paying.</p><div class="price">NZ$90</div><a class="btn alt" href="mailto:Dreamledger.org@gmail.com?subject=Dwynen%20Commander%20deck%20availability">Request availability</a><a class="btn alt" href="https://cdn.jsdelivr.net/gh/KelpCoin/index.html@main/mtg/dwynen-gilt-leaf-daen.html">View product details</a></article>
+<article class="card"><span class="sku">SKU · EDH_IRENICUS_0001</span><h3>Jon Irenicus, Shattered One</h3><p>Dimir politics Commander deck. Review the listing and confirm current availability, condition and postage.</p><div class="price">NZ$220</div><a class="btn alt" href="mailto:Dreamledger.org@gmail.com?subject=Jon%20Irenicus%20Commander%20deck%20availability">Request availability</a><a class="btn alt" href="https://cdn.jsdelivr.net/gh/KelpCoin/index.html@main/mtg/jon-irenicus-shattered-one.html">View product details</a></article>
+</div>
+</section>
+<section class="section" id="tools"><p class="kicker">Free workbench</p><h2>Make your deck sing.</h2><div class="grid2"><a class="tile" href="https://cdn.jsdelivr.net/gh/KelpCoin/index.html@main/mtg/tools/index.html"><strong>Deck versus collection</strong><p>Find missing cards and export a clean list.</p></a><a class="tile" href="https://cdn.jsdelivr.net/gh/KelpCoin/index.html@main/mtg/tools/index.html"><strong>Opening-hand odds</strong><p>Check land counts and draw probabilities.</p></a><a class="tile" href="https://cdn.jsdelivr.net/gh/KelpCoin/index.html@main/mtg/community/index.html"><strong>Find a table</strong><p>Community and local play across Aotearoa.</p></a></div></section>
+<section class="section" id="community"><p class="kicker">The gathering</p><h2>Cards are better across a table.</h2><p>Find the community, share what you're brewing and discover local play.</p><a class="btn alt" href="https://cdn.jsdelivr.net/gh/KelpCoin/index.html@main/mtg/community/index.html">Open Magic NZ community</a></section>
+<section class="section" id="contact"><p class="kicker">Contact</p><h2>Ask about a listing.</h2><p>Confirm stock, condition, postage and payment details before committing to a purchase.</p><a class="btn" href="mailto:Dreamledger.org@gmail.com">Email DreamLedger</a><p class="note" style="margin-top:18px">This is a static continuity page. Account actions, seller submissions and live catalogue search are not enabled on this mirror. Existing checkout links are unchanged; their current payment status has not been independently revalidated here.</p></section>
+</main>
+<footer><div class="wrap">DreamLedger Magic · Independent New Zealand community surface. Magic: The Gathering © Wizards of the Coast.</div></footer>
+</body></html>
